@@ -1,0 +1,8 @@
+Package: org.wxtg.tweak
+Name: wxtg
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Description: Local emoji panel for WeChat and Telegram, with Telegram sticker-pack import and auto categories.
+Maintainer: wxtg Contributors
+Section: Tweaks
+Depends: mobilesubstrate

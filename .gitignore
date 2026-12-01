@@ -1,0 +1,30 @@
+# Local builds, dependencies and tooling
+.theos/
+packages/
+deps/
+vendor/
+node_modules/
+.wrangler/
+__pycache__/
+.DS_Store
+*.o
+*.a
+*.dylib
+*.deb
+*.ipa
+*.py[cod]
+/tools/tgconvert
+/tools/tgconvert_ios
+/out/
+/converted/
+
+# Credentials and local settings
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+wrangler.local.toml
+*.key
+*.pem
+*.p12
+*.mobileprovision
